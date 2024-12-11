@@ -9,6 +9,7 @@
 ### View the images:
 
 `/mnt/UDISK/ai_image/flowdetect_img/`
+> Note: You might have to create this directory, it is deleted during calibration
 
 ### Turn off the nozzlecam:
 
