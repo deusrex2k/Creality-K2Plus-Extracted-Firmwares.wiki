@@ -2,7 +2,7 @@
 
 `echo 0 > /sys/class/gpio/gpio162/value`
 
-### Capture the nozzle cam image`
+### Capture the nozzle cam image
 
 `/usr/bin/ai_capture 1`
 
