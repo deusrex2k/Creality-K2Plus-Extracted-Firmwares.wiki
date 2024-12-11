@@ -9,5 +9,6 @@ You can use Wireshark to monitor the traffic between Creality Print on your comp
 
 `{"method":"set","params":{"modifyMaterial":{"id":0,"boxId":0,"rfid":"","type":"PLA","vendor":"Creality","name":"Ender-PLA","color":"#06c84ff","minTemp":190.0,"maxTemp":240.0,"pressure":0.04}}}`
 
+This command will return the materials currently loaded into the CFS:
 
-Websocket 
+`{"method":"get","params":{"boxsInfo":1,"boxConfig":{}}}`
