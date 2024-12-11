@@ -4,6 +4,6 @@
 * [[Web interfaces|web-interfaces]] - Fluidd, Camera, Websocket, etc
 * [[Slicer Profiles|slicer-profiles]]
 * [[Custom GCode and Macros|custom-gcode]]
-* [[Filament / Materials Database|filament---materials-database]]
+* [[Filament / Materials Database|filament---material-database]]
 * [[RFID Filament|rfid-filament]]
 * [[Nozzlecam|nozzlecam]]
