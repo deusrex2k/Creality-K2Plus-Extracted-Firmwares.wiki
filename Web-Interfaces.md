@@ -1,6 +1,8 @@
+### Known web interfaces
 * Fluid: http://printerip:4408
 * Camera: http://printerip:8000
 * Websocket: http://printerip:9999
+* Web server: http://printerip
 
 ### Websocket
 The printer communicates with Creality Print over port 9999. This is used to send data like current nozzle position, current file printing, and materials loaded. Basically, you can use this to get all the information you can see when you view your Device in Creality Print. You can also send some data to the printer, such as update the color of any non-RFID filament loaded. 
@@ -12,3 +14,6 @@ You can use Wireshark to monitor the traffic between Creality Print on your comp
 This command will return the materials currently loaded into the CFS:
 
 `{"method":"get","params":{"boxsInfo":1,"boxConfig":{}}}`
+
+### Webserver
+The printer has a basic webserver that it uses to supply some images and json files to Creality Print that wouldn't make sense to send over the Websocket connection. 
