@@ -4,5 +4,5 @@
 * Slicer Profiles
 * Custom GCode
 * Filament & Materials
-* [RFID Filament](/rfid-filament)
+* [[RFID Filament|rfid-filament]]
 * Nozzlecam
