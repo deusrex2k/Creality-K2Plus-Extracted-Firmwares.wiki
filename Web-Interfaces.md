@@ -8,3 +8,6 @@ The printer communicates with Creality Print over port 9999. This is used to sen
 You can use Wireshark to monitor the traffic between Creality Print on your computer to the printer to see what capabilities it has. For example, you can see that when you update the filament color in Creality Print, this command is sent over the Websocket connection:
 
 `{"method":"set","params":{"modifyMaterial":{"id":0,"boxId":0,"rfid":"","type":"PLA","vendor":"Creality","name":"Ender-PLA","color":"#06c84ff","minTemp":190.0,"maxTemp":240.0,"pressure":0.04}}}`
+
+
+Websocket 
