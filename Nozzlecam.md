@@ -8,4 +8,8 @@
 
 ### View the images:
 
-`/mnt/UDISK/ai_image/`
+`/mnt/UDISK/ai_image/flowdetect_img/`
+
+### Turn off the nozzlecam:
+
+`echo 1 > /sys/class/gpio/gpio162/value`
