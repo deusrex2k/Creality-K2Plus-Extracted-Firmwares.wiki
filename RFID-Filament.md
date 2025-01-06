@@ -29,5 +29,5 @@ To generate the data needed for a tag, all you have to do is create the ASCII st
 
 ## Apps to generate tags
 
-Proxmark3 for CFS - https://deusrex2k.github.io/proxmark4cfs.html
-Android - RFID for CFS - https://play.google.com/store/apps/details?id=com.lot38designs.cfsrfid 
+* Proxmark3 for CFS - https://deusrex2k.github.io/proxmark4cfs.html
+* Android - RFID for CFS - https://play.google.com/store/apps/details?id=com.lot38designs.cfsrfid 
