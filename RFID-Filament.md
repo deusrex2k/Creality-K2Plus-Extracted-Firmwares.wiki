@@ -4,7 +4,7 @@
 Creality uses Mifare Classic 1k tags. There are reports that Mifare Mini tags also work. Mifare Classic 1k tags are broken up into 16 Sectors of 4 Blocks. Each block is 16 bytes. The 4th block is for security, so only 3 blocks are usable in each sector. The security section has the keys used to encrypt the data.
 
 ## Data structure
-In this case, Creality supports the default key of 0xFFFFFFFFFFF. Creality only uses Sector 1 (blocks 4, 5, 6). The data is stored as an ASCII string, which gets converted to HEX when written to the tag. Here is an example ASCII string:
+Creality tags are encrypted, however, Creality also supports tags using the default key of 0xFFFFFFFFFFF. Creality only uses Sector 1 (blocks 4, 5, 6). The data is stored as an ASCII string, which gets converted to HEX when written to the tag. Here is an example ASCII string:
 
 `56D241200A2100001#0000FF016500000100000000000000`
 
