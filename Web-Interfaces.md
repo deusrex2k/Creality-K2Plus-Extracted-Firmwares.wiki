@@ -19,7 +19,7 @@ This command will return the materials currently loaded into the CFS:
 The printer has a basic webserver that it uses to supply some images and json files to Creality Print that wouldn't make sense to send over the Websocket connection. 
 
 The files are linked in: /usr/share/frontend/downloads/
-* defData
+* downloads/defData
   * Location on disk: /etc/sysConfig/defData/
   * Files: 
     * Auto_Em.gcode
@@ -38,14 +38,14 @@ The files are linked in: /usr/share/frontend/downloads/
     * line_width_height.gcode
     * file_icon.png
     * material_database.json
-* humbnail (Yes, it's missing the T in Thumbnail)
+* downloads/humbnail (Yes, it's missing the T in Thumbnail)
   * Location on disk: /tmp/creality/local_gcode/humbnail/
   * Files: Contains [t]humbnail images of all gcode files loaded on the printer
-* original
+* downloads/original
   * Location on disk: /tmp/creality/original/
   * Files: current_print_image.png
     * Full size image of current (or last) item printing
-* video
+* downloads/video
   * Location on disk: /mnt/UDISK/creality/userdata/delay_image/video/
   * Files: Contains all the timelapse videos
 
